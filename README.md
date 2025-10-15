@@ -21,7 +21,6 @@ Open `http://localhost:5173`
 ## ✨ Features
 
 - **Real-time updates**: Network recalculates instantly
-- **Visual connections**: Blue = positive weights, Red = negative weights
 - **5 Activation functions**: Linear, Sigmoid, Signum, Tanh, Step
 - **4 GIN methods**: Sum, Product, Min, Max
 - **Reset weights**: Click "Reset Weights" to set all weights to 0

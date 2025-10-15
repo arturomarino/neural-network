@@ -113,7 +113,7 @@ export default function Simulation() {
       <div className="simulation-header">
         <div className="header-left">
           <h1>🧠 Neural Network Simulator</h1>
-          <p>Configure and visualize your MLP in real-time</p>
+        
         </div>
         <div className="header-controls">
           <button onClick={handleReinitializeWeights} className="btn-reinit">

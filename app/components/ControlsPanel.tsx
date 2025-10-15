@@ -91,7 +91,7 @@ export const ControlsPanel: React.FC<ControlsPanelProps> = ({ mode = 'inputs' })
               <div className="weights-list">
                 {weights[selectedLayer][selectedNeuron].map((weight, index) => (
                   <div key={index} className="control-group">
-                    <label>Weight {index + 1}</label>
+                    <label>Weight({selectedNeuron + 1};{index + 1})</label>
                     <input
                       type="range"
                       min="-2"

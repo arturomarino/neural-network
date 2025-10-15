@@ -40,7 +40,7 @@ export const NetworkVisualizer: React.FC<NetworkVisualizerProps> = ({
     const layers = container.querySelectorAll('.layer');
 
     // Draw connections
-    ctx.strokeStyle = 'rgba(255, 255, 255, 0.1)';
+    ctx.strokeStyle = 'rgba(102, 126, 234, 1)';
     ctx.lineWidth = 1;
 
     layers.forEach((layer, layerIndex) => {
@@ -61,13 +61,6 @@ export const NetworkVisualizer: React.FC<NetworkVisualizerProps> = ({
           const y1 = currentRect.top + currentRect.height / 2 - containerRect.top;
           const x2 = nextRect.left + nextRect.width / 2 - containerRect.left;
           const y2 = nextRect.top + nextRect.height / 2 - containerRect.top;
-
-          // Color based on weight value if available
-          if (weights[layerIndex]?.[nextIndex]) {
-            const weight = weights[layerIndex][nextIndex][0] || 0;
-            const color = weight >= 0 ? `rgba(102, 126, 234, 1)` : `rgba(245, 87, 108, 1)`;
-            ctx.strokeStyle = color;
-          }
 
           ctx.beginPath();
           ctx.moveTo(x1, y1);
