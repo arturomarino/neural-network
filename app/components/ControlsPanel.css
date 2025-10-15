@@ -1,0 +1,138 @@
+.controls-panel {
+  background: #1a1a1a;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.controls-tabs {
+  display: flex;
+  background: #0a0a0a;
+  border-bottom: 1px solid #333;
+}
+
+.tab {
+  flex: 1;
+  padding: 12px;
+  background: transparent;
+  border: none;
+  color: #888;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s;
+}
+
+.tab:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.tab.active {
+  color: #667eea;
+  background: rgba(102, 126, 234, 0.1);
+  border-bottom: 2px solid #667eea;
+}
+
+.controls-content {
+  padding: 24px;
+}
+
+.controls-content h3 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: #e0e0e0;
+  font-size: 18px;
+}
+
+.control-group,
+.config-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.control-group label,
+.config-group label {
+  min-width: 100px;
+  color: #aaa;
+  font-size: 14px;
+}
+
+.control-group input[type="range"] {
+  flex: 1;
+  height: 4px;
+  background: #333;
+  border-radius: 2px;
+  outline: none;
+  -webkit-appearance: none;
+}
+
+.control-group input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  background: #667eea;
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+.control-group input[type="range"]::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  background: #667eea;
+  cursor: pointer;
+  border-radius: 50%;
+  border: none;
+}
+
+.control-value {
+  min-width: 50px;
+  text-align: right;
+  color: #667eea;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.config-group input[type="number"],
+.config-group select,
+.layer-selector select,
+.neuron-selector select {
+  flex: 1;
+  padding: 8px 12px;
+  background: #0a0a0a;
+  border: 1px solid #333;
+  border-radius: 6px;
+  color: #e0e0e0;
+  font-size: 14px;
+}
+
+.config-group input[type="number"]:focus,
+.config-group select:focus,
+.layer-selector select:focus,
+.neuron-selector select:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.layer-selector,
+.neuron-selector {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.layer-selector label,
+.neuron-selector label {
+  min-width: 100px;
+  color: #aaa;
+  font-size: 14px;
+}
+
+.weights-list {
+  margin-top: 16px;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+

@@ -1,0 +1,52 @@
+.neuron {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 8px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.neuron:hover {
+  transform: scale(1.1);
+}
+
+.neuron-circle {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s;
+}
+
+.neuron-input .neuron-circle {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+}
+
+.neuron-output .neuron-circle {
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+}
+
+.neuron-highlighted .neuron-circle {
+  box-shadow: 0 0 20px rgba(103, 126, 234, 0.8);
+  transform: scale(1.15);
+}
+
+.neuron-value {
+  color: white;
+  font-weight: bold;
+  font-size: 12px;
+}
+
+.neuron-label {
+  margin-top: 4px;
+  font-size: 11px;
+  color: #999;
+  text-align: center;
+}
+
+

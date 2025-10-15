@@ -1,0 +1,165 @@
+.result-panel {
+  background: #1a1a1a;
+  border-radius: 12px;
+  padding: 24px;
+  color: #e0e0e0;
+}
+
+.result-panel h2 {
+  margin-top: 0;
+  margin-bottom: 24px;
+  color: #fff;
+  font-size: 24px;
+}
+
+.result-panel h3 {
+  color: #e0e0e0;
+  font-size: 18px;
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #333;
+}
+
+.no-results {
+  text-align: center;
+  padding: 48px;
+  color: #666;
+  font-size: 16px;
+}
+
+.result-section {
+  margin-bottom: 32px;
+}
+
+.layer-config-summary {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 16px;
+  font-size: 12px;
+  color: #888;
+  flex-wrap: wrap;
+}
+
+.layer-config-summary span {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 4px 12px;
+  border-radius: 4px;
+}
+
+.result-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 16px;
+}
+
+.result-card {
+  background: #0a0a0a;
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 16px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.result-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.2);
+}
+
+.result-card.output-card {
+  border-color: #4facfe;
+}
+
+.result-header {
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #667eea;
+  font-size: 14px;
+}
+
+.result-value {
+  font-size: 18px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.result-details {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.result-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 0;
+  border-bottom: 1px solid #222;
+}
+
+.result-row:last-child {
+  border-bottom: none;
+}
+
+.result-row.highlight {
+  background: rgba(102, 126, 234, 0.1);
+  margin: 4px -8px -8px -8px;
+  padding: 12px 8px;
+  border-radius: 0 0 6px 6px;
+}
+
+.result-row .label {
+  color: #888;
+  font-size: 12px;
+}
+
+.result-row .value {
+  color: #e0e0e0;
+  font-weight: 600;
+  font-size: 13px;
+  font-family: monospace;
+}
+
+.result-row.highlight .value {
+  color: #667eea;
+  font-size: 16px;
+}
+
+.final-summary {
+  background: rgba(102, 126, 234, 0.1);
+  border: 2px solid #667eea;
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.final-outputs {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.final-output-value {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 16px 24px;
+  background: #0a0a0a;
+  border-radius: 8px;
+  min-width: 150px;
+}
+
+.output-label {
+  color: #888;
+  font-size: 12px;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.output-number {
+  color: #4facfe;
+  font-size: 28px;
+  font-weight: bold;
+  font-family: monospace;
+}
+
+
